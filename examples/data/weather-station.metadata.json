@@ -1,0 +1,14 @@
+{
+  "global": {
+    "title": "Synthetic weather station data, 12 May 2023",
+    "summary": "Synthetic ten-minute values for one spring day at a coastal weather station, with a daily cycle and a short rain shower in the afternoon. The values are made up for the SenseLib examples and are not a measurement."
+  },
+  "variables": {
+    "temperature": {"standard_name": "air_temperature"},
+    "rel_humidity": {"standard_name": "relative_humidity"},
+    "air_pressure": {"standard_name": "air_pressure"},
+    "wind_speed": {"standard_name": "wind_speed"},
+    "wind_dir": {"standard_name": "wind_from_direction", "units": "degree"},
+    "precip": {"standard_name": "lwe_thickness_of_precipitation_amount", "cell_methods": "time: sum"}
+  }
+}

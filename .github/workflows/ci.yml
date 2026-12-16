@@ -1,0 +1,53 @@
+# SPDX-FileCopyrightText: 2026 The SenseLib Authors
+# SPDX-License-Identifier: Apache-2.0
+
+# Each job runs one nox session, so `nox` runs the same checks locally.
+# Every action is pinned to a commit, with its tag in a comment; Dependabot
+# proposes updates (.github/dependabot.yml).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  # The release workflow runs these jobs first and publishes only if all pass.
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: tests (${{ matrix.os }}, Python ${{ matrix.python }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.11", "3.12", "3.13", "3.14", "3.15"]
+        include:
+          - os: macos-latest
+            python: "3.14"
+          - os: windows-latest
+            python: "3.14"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uvx nox -s tests-${{ matrix.python }}
+
+  checks:
+    name: ${{ matrix.session }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # lowest: lowest declared dependency versions; lint: layers, domain terms,
+        # cheap import, CITATION.cff; licenses: REUSE; wheel: the sdist and wheel,
+        # installed clean; standalone: the wheel with a one-file plugin installed,
+        # then a broken one.
+        session: [lowest, lint, licenses, wheel, standalone]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uvx nox -s ${{ matrix.session }}

@@ -1,0 +1,21 @@
+{
+  "battery_voltage": "volts",
+  "correlation": "1",
+  "density": "kg m-3",
+  "depth": "meters",
+  "direction": "degrees",
+  "east_velocity": "m/s",
+  "echo_intensity": "dB",
+  "heading": "degrees",
+  "latitude": "degrees_north",
+  "longitude": "degrees_east",
+  "magnitude": "m/s",
+  "north_velocity": "m/s",
+  "pitch": "degrees",
+  "potential_temperature": "degree_C",
+  "power_supply_input": "V",
+  "roll": "degrees",
+  "speed_of_sound": "m/s",
+  "temperature": "degree_C",
+  "up_velocity": "m/s"
+}

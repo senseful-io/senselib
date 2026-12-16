@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The SenseLib Authors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Lines in the core package that may contain a term check_core_terms.py looks for.
+# Format: <path relative to src/senselib>: <exact line text, stripped>

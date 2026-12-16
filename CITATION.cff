@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: 2026 The SenseLib Authors
+# SPDX-License-Identifier: Apache-2.0
+
+cff-version: 1.2.0
+message: "If you use SenseLib, please cite it using this metadata."
+title: "SenseLib"
+abstract: "SenseLib is a Python library for standardizing heterogeneous sensor data in the Earth system sciences. With a reader for each format, built in or added as a plugin, it converts raw data from different instruments and manufacturers into standardized Level-1 datasets. They are held in memory as xarray Dataset objects and written as netCDF files with CF and ACDD metadata. Original sensor information and provenance are kept with the data, and the standardization involves no scientific interpretation, quality control or corrections."
+type: software
+version: "0.0.1"
+date-released: 2026-12-16
+authors:
+  - family-names: "Sorge"
+    given-names: "Yves"
+    orcid: "https://orcid.org/0009-0007-0043-9207"
+repository-code: "https://github.com/senseful-io/senselib"
+keywords:
+  - sensors
+  - data
+  - standardization
+  - netcdf
+  - cf
+  - acdd
+  - xarray
+  - level-1
+references:
+  - type: software
+    title: "SeaSenseLib"
+    doi: "10.5281/zenodo.20044197"
+    repository-code: "https://github.com/ocean-uhh/seasenselib"
+    authors:
+      - family-names: "Sorge"
+        given-names: "Yves"
+        orcid: "https://orcid.org/0009-0007-0043-9207"
+      - family-names: "Frajka-Williams"
+        given-names: "Eleanor"
+        orcid: "https://orcid.org/0000-0001-8773-7838"

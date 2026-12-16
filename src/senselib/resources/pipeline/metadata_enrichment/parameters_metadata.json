@@ -1,0 +1,101 @@
+{
+  "battery_voltage": {
+    "long_name": "Battery voltage"
+  },
+  "conductivity": {
+    "coverage_content_type": "physicalMeasurement",
+    "long_name": "Conductivity"
+  },
+  "correlation": {
+    "long_name": "Correlation"
+  },
+  "density": {
+    "long_name": "Density"
+  },
+  "depth": {
+    "coverage_content_type": "coordinate",
+    "long_name": "Depth",
+    "standard_name": "depth"
+  },
+  "direction": {
+    "long_name": "Direction"
+  },
+  "east_velocity": {
+    "long_name": "Eastward velocity"
+  },
+  "echo_intensity": {
+    "long_name": "Echo intensity"
+  },
+  "heading": {
+    "long_name": "Heading angle"
+  },
+  "latitude": {
+    "coverage_content_type": "coordinate",
+    "long_name": "Latitude",
+    "standard_name": "latitude"
+  },
+  "longitude": {
+    "coverage_content_type": "coordinate",
+    "long_name": "Longitude",
+    "standard_name": "longitude"
+  },
+  "magnitude": {
+    "long_name": "Magnitude"
+  },
+  "north_velocity": {
+    "long_name": "Northward velocity"
+  },
+  "fluorescence": {
+    "coverage_content_type": "physicalMeasurement",
+    "long_name": "Fluorescence"
+  },
+  "oxygen": {
+    "coverage_content_type": "physicalMeasurement",
+    "long_name": "Oxygen"
+  },
+  "par": {
+    "coverage_content_type": "physicalMeasurement",
+    "long_name": "Photosynthetically Active Radiation"
+  },
+  "pitch": {
+    "long_name": "Pitch angle",
+    "standard_name": "platform_pitch_angle"
+  },
+  "potential_temperature": {
+    "long_name": "Potential Temperature θ"
+  },
+  "power_supply_input": {
+    "long_name": "Power supply input voltage"
+  },
+  "pressure": {
+    "coverage_content_type": "physicalMeasurement",
+    "long_name": "Pressure"
+  },
+  "roll": {
+    "long_name": "Roll angle",
+    "standard_name": "platform_roll_angle"
+  },
+  "salinity": {
+    "coverage_content_type": "physicalMeasurement",
+    "long_name": "Salinity"
+  },
+  "speed_of_sound": {
+    "long_name": "Speed of sound"
+  },
+  "temperature": {
+    "coverage_content_type": "physicalMeasurement",
+    "long_name": "Temperature"
+  },
+  "time": {
+    "coverage_content_type": "coordinate",
+    "long_name": "Time",
+    "standard_name": "time"
+  },
+  "turbidity": {
+    "coverage_content_type": "physicalMeasurement",
+    "long_name": "Turbidity"
+  },
+  "up_velocity": {
+    "long_name": "Upward velocity"
+  }
+}

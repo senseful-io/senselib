@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: 2026 The SenseLib Authors
+# SPDX-License-Identifier: Apache-2.0
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local envs and tool caches
+.venv/
+.venvs/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# uv's lock file
+uv.lock
+
+# Editors / os clutter
+.vscode/
+.idea/
+.DS_Store

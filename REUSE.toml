@@ -1,0 +1,134 @@
+version = 1
+
+# Files without a comment syntax of their own, and the copyright lines of the
+# files that hold SeaSenseLib code. Every file that can carry a comment names
+# its license in its own SPDX header.
+
+[[annotations]]
+path = [
+    "AUTHORS",
+    "NOTICE",
+    "README.md",
+    "SECURITY.md",
+    "docs/limitations.md",
+    "src/senselib/py.typed",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 The SenseLib Authors"
+SPDX-License-Identifier = "Apache-2.0"
+
+# The examples: data, metadata files and a plugin, none of them with a header.
+[[annotations]]
+path = "examples/**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 The SenseLib Authors"
+SPDX-License-Identifier = "Apache-2.0"
+
+# JSON resource files imported unchanged from SeaSenseLib.
+[[annotations]]
+path = [
+    "src/senselib/resources/pipeline/mapping/mapping_regex.json",
+    "src/senselib/resources/pipeline/metadata_enrichment/acdd.json",
+    "src/senselib/resources/presets/minimal.json",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+    "2023 Yves Sorge",
+    "2024-2025 University of Hamburg, Oceanography (Experimental Oceanography working group)",
+    "2023-2025 SeaSenseLib contributors",
+]
+SPDX-License-Identifier = "MIT"
+
+# JSON resource files imported from SeaSenseLib and then changed.
+[[annotations]]
+path = [
+    "src/senselib/resources/pipeline/finalization/raw_metadata.json",
+    "src/senselib/resources/pipeline/mapping/mappings_default.json",
+    "src/senselib/resources/pipeline/metadata_enrichment/acdd_auto.json",
+    "src/senselib/resources/pipeline/metadata_enrichment/cf_coordinate_defaults.json",
+    "src/senselib/resources/pipeline/metadata_enrichment/parameters_metadata.json",
+    "src/senselib/resources/pipeline/unit_handling/expected_units.json",
+    "src/senselib/resources/pipeline/unit_handling/unit_aliases.json",
+    "src/senselib/resources/pipeline/unit_handling/unit_normalizations.json",
+    "src/senselib/resources/presets/default.json",
+    "src/senselib/resources/presets/full.json",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+    "2023 Yves Sorge",
+    "2024-2025 University of Hamburg, Oceanography (Experimental Oceanography working group)",
+    "2023-2025 SeaSenseLib contributors",
+    "2026 The SenseLib Authors",
+]
+SPDX-License-Identifier = "Apache-2.0 AND MIT"
+
+# Code imported from SeaSenseLib, changed or not. Each file names its license
+# in its own header: MIT if unchanged, Apache-2.0 AND MIT once changed, with
+# SenseLib's copyright line for the changes. A comment line after the header
+# says that the file contains code from SeaSenseLib.
+[[annotations]]
+path = [
+    "src/senselib/_version.py",
+    "src/senselib/cli/commands/data.py",
+    "src/senselib/cli/parser.py",
+    "src/senselib/conventions/acdd.py",
+    "src/senselib/conventions/acdd_auto.py",
+    "src/senselib/conventions/cf.py",
+    "src/senselib/conventions/user_metadata.py",
+    "src/senselib/pipeline/base.py",
+    "src/senselib/pipeline/config.py",
+    "src/senselib/pipeline/derivation/helpers.py",
+    "src/senselib/pipeline/derivation/runner.py",
+    "src/senselib/pipeline/derivation/stage.py",
+    "src/senselib/pipeline/factory.py",
+    "src/senselib/pipeline/finalization/global_attributes.py",
+    "src/senselib/pipeline/finalization/processor_metadata.py",
+    "src/senselib/pipeline/finalization/raw_metadata.py",
+    "src/senselib/pipeline/finalization/sorting.py",
+    "src/senselib/pipeline/finalization/stage.py",
+    "src/senselib/pipeline/interfaces.py",
+    "src/senselib/pipeline/mapping/dict_strategy.py",
+    "src/senselib/pipeline/mapping/regex_strategy.py",
+    "src/senselib/pipeline/mapping/runner.py",
+    "src/senselib/pipeline/mapping/stage.py",
+    "src/senselib/pipeline/mapping/strategy_runner.py",
+    "src/senselib/pipeline/mapping/user_strategy.py",
+    "src/senselib/pipeline/metadata_enrichment/stage.py",
+    "src/senselib/pipeline/metadata_extraction/attribute_extractor.py",
+    "src/senselib/pipeline/metadata_extraction/extraction_runner.py",
+    "src/senselib/pipeline/metadata_extraction/global_attribute_extractor.py",
+    "src/senselib/pipeline/metadata_extraction/stage.py",
+    "src/senselib/pipeline/runner.py",
+    "src/senselib/pipeline/stages.py",
+    "src/senselib/pipeline/transformation/reader_hook.py",
+    "src/senselib/pipeline/transformation/runner.py",
+    "src/senselib/pipeline/transformation/stage.py",
+    "src/senselib/pipeline/units/converter.py",
+    "src/senselib/pipeline/units/normalizer.py",
+    "src/senselib/pipeline/units/stage.py",
+    "src/senselib/pipeline/units/tables.py",
+    "src/senselib/pipeline/utils.py",
+    "src/senselib/pipeline/validation/cf_validator.py",
+    "src/senselib/pipeline/validation/runner.py",
+    "src/senselib/pipeline/validation/stage.py",
+    "src/senselib/pipeline/validation/unit_validator.py",
+    "src/senselib/registry/detection.py",
+    "src/senselib/writers/netcdf.py",
+    "tests/conventions/test_user_metadata.py",
+    "tests/pipeline/test_base.py",
+    "tests/pipeline/test_finalization.py",
+    "tests/pipeline/test_mapping.py",
+    "tests/pipeline/test_metadata_extraction.py",
+    "tests/pipeline/test_runner.py",
+    "tests/pipeline/test_transformation.py",
+    "tests/pipeline/test_units.py",
+    "tests/pipeline/test_units_stage.py",
+    "tests/pipeline/test_utils.py",
+    "tests/pipeline/test_validation.py",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+    "2023 Yves Sorge",
+    "2024-2025 University of Hamburg, Oceanography (Experimental Oceanography working group)",
+    "2023-2025 SeaSenseLib contributors",
+]

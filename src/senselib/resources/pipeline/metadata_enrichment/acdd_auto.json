@@ -1,0 +1,63 @@
+{
+  "fallback_title": "Level-1 dataset",
+  "base_keywords": [
+    "in situ",
+    "level-1"
+  ],
+  "source_format_attr_keys": [
+    "source_format_name",
+    "source_format",
+    "raw_format"
+  ],
+  "time_coord_names": [
+    "time"
+  ],
+  "raw_filename_attr": "raw_filename",
+  "format_token_map": {},
+  "format_token_blacklist": [
+    "legacy",
+    "auto",
+    "default"
+  ],
+  "lat_names": [
+    "latitude",
+    "lat"
+  ],
+  "lon_names": [
+    "longitude",
+    "lon"
+  ],
+  "depth_names": [
+    "depth"
+  ],
+  "depth_alt_names": [],
+  "vertical_extent_names": [
+    "depth"
+  ],
+  "depth_unit_safe": [
+    "m",
+    "meter",
+    "meters",
+    "metre",
+    "metres"
+  ],
+  "aux_variable_suffixes": [
+    "_qc",
+    "_quality_flag",
+    "_original"
+  ],
+  "aux_variable_substrings": [
+    "flag",
+    "qc",
+    "quality",
+    "status",
+    "mask",
+    "scan"
+  ],
+  "exclude_variable_names": [
+    "datasetid",
+    "dataset_id"
+  ],
+  "keyword_prefix_strip": [],
+  "keyword_standard_name_overrides": {}
+}

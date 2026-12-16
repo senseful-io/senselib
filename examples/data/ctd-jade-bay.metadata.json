@@ -1,0 +1,23 @@
+{
+  "global": {
+    "title": "CTD downcast in the Jade Bay, 12 May 2023",
+    "summary": "A downcast with a Sea-Bird SBE 19plus CTD in the Jade Bay near Wilhelmshaven on 12 May 2023, from 0.26 to 12.03 dbar. One scan per second, taken from the 4 Hz record without averaging.",
+    "geospatial_lat_min": 53.4968,
+    "geospatial_lat_max": 53.4968,
+    "geospatial_lat_units": "degree_north",
+    "geospatial_lon_min": 8.1815,
+    "geospatial_lon_max": 8.1815,
+    "geospatial_lon_units": "degree_east"
+  },
+  "variables": {
+    "pressure": {"standard_name": "sea_water_pressure"},
+    "temperature": {"standard_name": "sea_water_temperature"},
+    "conductivity": {"standard_name": "sea_water_electrical_conductivity"},
+    "salinity": {"standard_name": "sea_water_practical_salinity", "units": "1"},
+    "flag": {
+      "long_name": "scan marked by Sea-Bird's loop edit",
+      "flag_values": [0.0, 1.0],
+      "flag_meanings": "not_marked marked_by_loop_edit"
+    }
+  }
+}

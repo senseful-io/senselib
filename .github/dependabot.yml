@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 The SenseLib Authors
+# SPDX-License-Identifier: Apache-2.0
+
+# Dependabot proposes updates of the actions in .github/workflows, once a week
+# and in one pull request. Each update changes the pinned commit and the tag in
+# the comment beside it. A release is proposed only once it is seven days old.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]

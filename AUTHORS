@@ -1,0 +1,27 @@
+The SenseLib Authors
+====================
+
+"The SenseLib Authors" in SenseLib's copyright notices means the people listed
+here. Each keeps the copyright in their contributions. Where an employer holds
+the rights in a contribution, the employer does.
+
+Code imported from SeaSenseLib is not by The SenseLib Authors. NOTICE names its
+copyright holders, and REUSE.toml lists the files that contain it.
+
+Original author
+---------------
+
+Yves Sorge, who started ctd-tools in 2023, from which SeaSenseLib and then
+SenseLib grew.
+
+Contributors
+------------
+
+People who contribute to SenseLib are added here.
+
+Maintainer
+----------
+
+Yoveno GmbH maintains SenseLib, through Yves Sorge, as part of the Senseful I/O
+open-source initiative. Maintaining the project does not make it the owner of
+the code.

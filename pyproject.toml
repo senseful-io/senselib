@@ -1,0 +1,127 @@
+# SPDX-FileCopyrightText: 2026 The SenseLib Authors
+# SPDX-License-Identifier: Apache-2.0
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "senselib"
+version = "0.0.1"
+description = "Python library for standardizing heterogeneous sensor data from different instruments and manufacturers as Level-1 datasets in xarray and netCDF, with CF and ACDD metadata."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0 AND MIT"
+license-files = ["LICENSE", "LICENSES/*.txt", "NOTICE", "AUTHORS"]
+authors = [{ name = "The SenseLib Authors" }]
+maintainers = [{ name = "Yoveno GmbH" }]
+keywords = ["sensors", "data", "standardization", "netcdf", "cf", "acdd", "xarray", "level-1"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
+  "Topic :: Scientific/Engineering",
+  "Typing :: Typed",
+]
+# Floors are the versions the "lowest" job installs and tests.
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "xarray>=2024.10",
+  "netCDF4>=1.7.2",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8"]
+units = ["pint>=0.24"]
+excel = ["openpyxl>=3.1"]
+yaml = ["PyYAML>=6.0"]
+
+[project.scripts]
+senselib = "senselib.__main__:main"
+
+[project.urls]
+Source = "https://github.com/senseful-io/senselib"
+Issues = "https://github.com/senseful-io/senselib/issues"
+Changelog = "https://github.com/senseful-io/senselib/releases"
+
+[dependency-groups]
+test = ["pytest>=8"]
+lint = ["import-linter>=2.1", "cffconvert>=2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+senselib = ["py.typed", "resources/**/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-markers", "--strict-config", "-ra"]
+xfail_strict = true
+markers = [
+  "slow: takes longer than a few seconds",
+]
+
+# Layers from top to bottom: a module may import only from layers below it.
+# Optional layers, in parentheses, are listed before their package exists.
+[tool.importlinter]
+root_package = "senselib"
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "The core imports no domain package"
+type = "forbidden"
+source_modules = ["senselib"]
+forbidden_modules = [
+  "seasenselib",
+  "senselib_ocean",
+  "gsw",
+  "pycnv",
+  "mhkit",
+  "dolfyn",
+  "pyrsktools",
+  "seabirdscientific",
+]
+
+# Dependencies run one way: cli uses api, api uses pipeline and registry, pipeline
+# uses registry, and registry uses only contracts and errors. The folders of
+# built-in plugins do not import one another.
+[[tool.importlinter.contracts]]
+name = "Layers"
+type = "layers"
+layers = [
+  "senselib.__main__",
+  "senselib.cli",
+  "senselib.api",
+  "senselib.plotters | senselib.readers | senselib.writers",
+  "senselib.pipeline : senselib.conventions",
+  "senselib.registry | senselib.resources",
+  "senselib.contracts",
+  "senselib.errors",
+]
+
+# Built-in plugins import only senselib.contracts, senselib.errors and their own
+# common/ folder, as an installed plugin would.
+[[tool.importlinter.contracts]]
+name = "Built-in plugins import only contracts and errors"
+type = "forbidden"
+source_modules = ["senselib.plotters", "senselib.readers", "senselib.writers"]
+forbidden_modules = [
+  "senselib.__main__",
+  "senselib._version",
+  "senselib.api",
+  "senselib.cli",
+  "senselib.conventions",
+  "senselib.pipeline",
+  "senselib.registry",
+  "senselib.resources",
+]

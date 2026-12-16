@@ -1,0 +1,7 @@
+[project]
+name = "my-logger"
+version = "0.1.0"
+dependencies = ["senselib"]
+
+[project.entry-points."senselib.plugins"]
+my_logger = "my_logger"

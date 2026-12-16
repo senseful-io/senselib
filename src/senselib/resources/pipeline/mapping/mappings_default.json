@@ -1,0 +1,119 @@
+{
+  "altimeter": [
+    "altimeter"
+  ],
+  "par": [
+    "par",
+    "PAR"
+  ],
+  "battery_voltage": [
+    "battery voltage"
+  ],
+  "chlorophyll": [
+    "Chlorophyll"
+  ],
+  "conductivity": [
+    "COND",
+    "Conductivity"
+  ],
+  "density": [
+    "Density",
+    "density"
+  ],
+  "depth": [
+    "Depth"
+  ],
+  "east_amplitude": [
+    "Eastward amplitude"
+  ],
+  "east_velocity": [
+    "east_velocity",
+    "eastward_velocity",
+    "Eastward velocity"
+  ],
+  "heading": [
+    "Heading angle",
+    "heading_angle",
+    "platform_heading_angle"
+  ],
+  "fluorescence": [
+    "Fluorescence"
+  ],
+  "latitude": [
+    "latitude",
+    "LATITUDE",
+    "lat",
+    "LAT",
+    "Latitude",
+    "Lat"
+  ],
+  "longitude": [
+    "longitude",
+    "LONGITUDE",
+    "lon",
+    "LON",
+    "Longitude",
+    "Lon"
+  ],
+  "north_amplitude": [
+    "Northward amplitude"
+  ],
+  "north_velocity": [
+    "north_velocity",
+    "northward_velocity",
+    "Northward velocity"
+  ],
+  "oxygen": [
+    "Oxygen",
+    "O2",
+    "Dissolved O2",
+    "Dissolved Oxygen",
+    "Dissolved O₂"
+  ],
+  "potential_temperature": [
+    "THETA"
+  ],
+  "power_supply_input": [],
+  "pressure": [
+    "PRES",
+    "Pressure"
+  ],
+  "roll": [
+    "Roll angle",
+    "roll_angle",
+    "platform_roll_angle"
+  ],
+  "salinity": [
+    "SAL",
+    "Salinity"
+  ],
+  "speed_of_sound": [
+    "Soundspeed",
+    "Speed of Sound",
+    "speed_of_sound"
+  ],
+  "temperature": [
+    "TEMP",
+    "temp",
+    "Temp",
+    "Temperature",
+    "temperature"
+  ],
+  "turbidity": [
+    "Turbidity",
+    "TURB"
+  ],
+  "up_amplitude": [
+    "Upward amplitude"
+  ],
+  "up_velocity": [
+    "up_velocity",
+    "upward_velocity",
+    "Upward velocity"
+  ],
+  "redox_potential": [
+    "EH",
+    "redox",
+    "Redox potential"
+  ]
+}

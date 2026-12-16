@@ -1,0 +1,16 @@
+SenseLib
+Copyright 2026 The SenseLib Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It includes code from SeaSenseLib (https://github.com/ocean-uhh/seasenselib),
+taken from its repository at commit 21f09e712644796d2fe97d5018425b5666a5d9d0.
+That code is licensed under the MIT License with these notices:
+
+  Copyright (c) 2023 Yves Sorge
+  Copyright (c) 2024-2025 University of Hamburg, Oceanography (Experimental Oceanography working group)
+  Copyright (c) 2023–2025 SeaSenseLib contributors
+
+The full MIT License text is in LICENSES/MIT.txt. REUSE.toml lists the files
+that contain such code. Each of them that can carry a comment also says so in
+its SPDX header.

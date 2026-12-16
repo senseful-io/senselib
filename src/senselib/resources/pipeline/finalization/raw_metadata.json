@@ -1,0 +1,11 @@
+{
+  "preserve_global_attributes": [
+    "platform",
+    "platform_vocabulary",
+    "deployment_id",
+    "campaign",
+    "site",
+    "program",
+    "project"
+  ]
+}
